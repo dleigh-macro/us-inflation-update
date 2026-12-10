@@ -1,0 +1,18 @@
+# Raw downloads: rebuilt by 01_download_data.R
+data/raw/
+
+# Exploratory work, not for publication
+preliminary analysis/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Dated copies of the combined PDF (the current one is output/figures_A-D.pdf)
+output/figures_A-D_*.pdf
+
+# Windows / macOS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

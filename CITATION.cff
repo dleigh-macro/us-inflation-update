@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these figures, data, or code, please cite the paper below."
+title: "The Rise and Retreat of US Inflation: An Update — monthly-updated figures"
+authors:
+  - family-names: Ball
+    given-names: Laurence
+  - family-names: Leigh
+    given-names: Daniel
+  - family-names: Mishra
+    given-names: Prachi
+url: "https://github.com/dleigh-macro/us-inflation-update"
+repository-code: "https://github.com/dleigh-macro/us-inflation-update"
+license: MIT
+preferred-citation:
+  type: report
+  title: "The Rise and Retreat of US Inflation: An Update"
+  authors:
+    - family-names: Ball
+      given-names: Laurence M.
+    - family-names: Leigh
+      given-names: Daniel
+    - family-names: Mishra
+      given-names: Prachi
+  institution:
+    name: National Bureau of Economic Research
+  collection-title: NBER Working Paper Series
+  number: "33806"
+  year: 2025
+  month: 5
+  doi: 10.3386/w33806
+  url: "https://www.nber.org/papers/w33806"
+keywords:
+  - inflation
+  - Phillips curve
+  - V/U ratio
+  - median CPI
